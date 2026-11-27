@@ -2,7 +2,7 @@
 
 給長輩用的垃圾車、資源回收車追蹤和提醒。字大、按鈕大，車子快到時像鬧鐘一樣響。
 
-- **網頁版**（iPhone、Android 都能用）：https://pajh103082.github.io/lajiche/
+- **網頁版**（iPhone、Android 都能用）：https://pajh103082.github.io/Taiwan_Garbage_truck/
   - iPhone：用 Safari 打開 →「分享」→「加入主畫面」
   - 網頁版要開著畫面才會響
 - **Android App**：`android/` 資料夾（鎖螢幕也會響）
